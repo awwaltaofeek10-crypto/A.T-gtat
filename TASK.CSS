@@ -1,0 +1,46 @@
+
+
+.header{
+    width: 650px;
+    height: 80px;
+    background: linear-gradient(45deg, rgb(19, 19, 109), purple);
+   color: white;
+  text-align: center;
+  padding-top: 10px;
+  border-radius: 3px;
+
+  }
+.sidebar{
+  width: 200px;
+  height: 300px;
+  background: linear-gradient(45deg, rgb(19, 19, 109), purple);
+color: white;
+text-align: center;
+
+}
+.cont1{
+  width: 445px;
+  height: 100px;
+   background: linear-gradient(45deg, rgb(19, 19, 109), purple);
+  color: white;
+text-align: center;
+}
+.cont2{
+  width: 218px;
+  height: 180px;
+  background: linear-gradient(45deg, rgb(19, 19, 109), purple);
+  color: white;
+text-align: center;
+}
+
+.two-three{
+  display: flex;
+  gap: 3px;
+  margin: 5px;
+
+}
+.wrapper{
+  display: flex;
+  margin: 3px;
+  gap: 3px;
+}
